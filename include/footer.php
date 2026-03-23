@@ -4,7 +4,7 @@
             <div class="row footer-top py-5">
                 <!-- Branding & Description -->
                 <div class="col-lg-6 col-md-6 mb-5 mb-lg-0">
-                    <div class="footer-brand d-flex align-items-center mb-3">
+                    <div class="footer-brand mb-3">
                         <img src="assets/images/logo.webp" alt="Jack Store" class="footer-logo-img mr-2">
 
                     </div>

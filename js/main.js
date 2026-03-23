@@ -18,11 +18,17 @@ $(document).ready(function () {
     $('.testimonial-slider').slick({
         centerMode: true,
         centerPadding: '20%',
-        slidesToShow: 1,
+        slidesToShow: 3,
         infinite: true,
+        autoplay: true,
+        autoplaySpeed: 4000,
+        speed: 600,
+        cssEase: 'cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+        dots: true,
         arrows: true,
         prevArrow: $('.test-prev'),
         nextArrow: $('.test-next'),
+        pauseOnHover: true,
         responsive: [
             {
                 breakpoint: 992,
