@@ -21,6 +21,11 @@ body {
     font-family: "Figtree", sans-serif;
 }
 
+p{
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
 h1,
 h2,
 h3,
@@ -29,6 +34,10 @@ h5,
 h6 {
     font-family: "Bai Jamjuree", sans-serif;
     font-weight: 700;
+}
+
+.section-padding{
+    padding: 100px 0;
 }
 
 /* Header Styles */
@@ -1172,3 +1181,169 @@ img {
     opacity: 0;
     transform: scale(0.8);
 }
+
+
+
+
+
+/* ABout inner page */
+.about-hero{
+    position: relative;
+    min-height: 400px;
+    color: #fff;
+    z-index: 10;
+    background: linear-gradient(135deg, #0041c7 0%, #0037a6 50%, #002f8f 100%);
+}
+
+.about-hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("https://www.transparenttextures.com/patterns/cubes.png");
+    opacity: 0.25;
+    z-index: 0;
+}
+
+.about-hero .container{
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title{
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero-text{
+    font-size: 1.4rem;
+    color: #cfcfcf;
+    max-width: 700px;
+    margin: auto;
+}
+
+.color-blue{
+    color: var(--primary-blue);
+}
+
+
+
+.btn-outline-light{
+    border: 2px solid var(--primary-blue);
+    color: var(--primary-blue);
+    background-color: #fff;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline-light:hover{
+    background: #fff;
+    color: var(--primary-blue);
+    transform: scale(1.05);
+}
+
+article.info-card {
+    box-shadow: 0 0px 6px #cecece;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.clients{
+    background: #f3f3f3;
+}
+
+
+.client-wrapper{
+    display:grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap:30px;
+}
+
+@media (max-width:1200px){
+    .client-wrapper{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width:768px){
+    .client-wrapper{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width:480px){
+    .client-wrapper{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* service */
+
+.service{
+    padding: 100px 60px;
+}
+
+.service-wrapper {
+    background-color: #eef1ff;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.service-title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.service-link-box{
+    background: var(--primary-blue);
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.service-img{
+    overflow: hidden;
+}
+
+.service-img img {
+    width: 100%;
+    height: 250px;
+    border-radius: 35px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.service-img:hover img {
+    transform: scale(1.05);
+}
+
+.service-detail img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.tech-wrapper{
+    display:grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap:30px;
+}
+
+.tech-box img{
+    height: 70px;
+    width: 70px;
+    object-fit: contain;
+}
+
+
+/* contact */
+.contact-map iframe{
+    width: 100%;
+    height: 250px;
+}
+
